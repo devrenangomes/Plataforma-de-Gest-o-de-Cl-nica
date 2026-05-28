@@ -1,4 +1,4 @@
-package main.java.com.clinica.models.enums;
+package com.clinica.models.enums;
 
 public enum Prioridade {
     BAIXA,

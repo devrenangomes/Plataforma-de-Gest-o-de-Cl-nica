@@ -1,6 +1,6 @@
-package main.java.com.clinica.models;
+package com.clinica.models;
 
-import main.java.com.clinica.models.enums.Prioridade;
+import com.clinica.models.enums.Prioridade;
 
 import java.util.ArrayList;
 

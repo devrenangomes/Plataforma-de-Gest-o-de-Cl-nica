@@ -1,8 +1,8 @@
-package main.java.com.clinica.models;
+package com.clinica.models;
 
 import java.util.ArrayList;
 import java.time.LocalDateTime;
-import main.java.com.clinica.models.enums.Especialidade;
+import com.clinica.models.enums.Especialidade;
 
 public class Profissional extends Pessoa {
     Especialidade especialidade;

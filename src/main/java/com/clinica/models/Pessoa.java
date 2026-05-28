@@ -1,6 +1,6 @@
-package main.java.com.clinica.models;
+package com.clinica.models;
 
-public class Pessoa {
+public abstract class Pessoa {
     private String nome;
     private String cpf;
     private int idade;
